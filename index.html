@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+  <meta name="theme-color" content="#f5f2ea">
+
+  <title>Daily Workpad</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="topbar">
+
+    <div>
+      <div class="brand">DAILY WORKPAD</div>
+      <h1 id="today">Today</h1>
+    </div>
+
+    <button id="addBtn" class="roundBtn">+</button>
+
+  </header>
+
+
+  <!-- ACTIVE WORK -->
+  <section class="activeCard">
+
+    <div class="activeInfo">
+
+      <div class="label">ACTIVE PROJECT</div>
+
+      <h2 id="activeProject">
+        No active project
+      </h2>
+
+      <div id="timer" class="timer">
+        00:00:00
+      </div>
+
+    </div>
+
+    <button id="startMain" class="startBtn">
+      START
+    </button>
+
+  </section>
+
+
+  <!-- PROJECTS -->
+  <section class="card">
+
+    <div class="sectionTitle">
+      <h3>Today's Work</h3>
+
+      <button id="calendarBtn">
+        Calendar
+      </button>
+    </div>
+
+    <div id="projects">
+      <!-- PROJECTS GENERATED HERE -->
+    </div>
+
+  </section>
+
+
+  <!-- QUICK NOTE -->
+  <section class="card">
+
+    <div class="sectionTitle">
+
+      <h3>Quick Note</h3>
+
+      <button id="saveNote">
+        Save
+      </button>
+
+    </div>
+
+    <textarea
+      id="note"
+      placeholder="Write something..."></textarea>
+
+  </section>
+
+
+  <!-- TIMELINE -->
+  <section class="card">
+
+    <div class="sectionTitle">
+      <h3>Timeline</h3>
+    </div>
+
+    <div id="timeline"></div>
+
+  </section>
+
+
+  <!-- BOTTOM NAV -->
+  <nav class="bottomNav">
+
+    <button class="navActive">
+      Today
+    </button>
+
+    <button id="navCalendar">
+      Calendar
+    </button>
+
+    <button id="navNew">
+      + New
+    </button>
+
+  </nav>
+
+
+  <!-- NEW PROJECT WINDOW -->
+  <div id="projectModal" class="modal hidden">
+
+    <div class="sheet">
+
+      <div class="sheetHeader">
+
+        <h2>New Project</h2>
+
+        <button class="closeBtn">
+          ×
+        </button>
+
+      </div>
+
+
+      <input
+        id="projectTitle"
+        type="text"
+        placeholder="Project title">
+
+
+      <textarea
+        id="projectDescription"
+        placeholder="Short note"></textarea>
+
+
+      <div class="taskLabel">
+        TASKS
+      </div>
+
+
+      <div id="taskInputs">
+
+        <input
+          class="taskInput"
+          placeholder="Task 1">
+
+        <input
+          class="taskInput"
+          placeholder="Task 2">
+
+        <input
+          class="taskInput"
+          placeholder="Task 3">
+
+        <input
+          class="taskInput"
+          placeholder="Task 4">
+
+        <input
+          class="taskInput"
+          placeholder="Task 5">
+
+      </div>
+
+
+      <button id="createProject" class="createBtn">
+        CREATE PROJECT
+      </button>
+
+    </div>
+
+  </div>
+
+
+  <!-- CALENDAR WINDOW -->
+  <div id="calendarModal" class="modal hidden">
+
+    <div class="sheet">
+
+      <div class="sheetHeader">
+
+        <h2>Calendar</h2>
+
+        <button class="closeBtn">
+          ×
+        </button>
+
+      </div>
+
+
+      <input
+        id="calendarDate"
+        type="date">
+
+
+      <div id="calendarList"></div>
+
+    </div>
+
+  </div>
+
+
+  <script src="app.js"></script>
+
+</body>
+</html>
